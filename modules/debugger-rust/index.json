@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "debugger-rust",
-    "sequence": 2,
-    "expires": "2027-03-26T12:02:24Z",
+    "sequence": 3,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "1.1.0",
     "versions": [
       {
@@ -82,7 +82,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "kM52bTlpktWPhUVpmUbYZ5fQiOjJ6nlLdU5nL4gKR92ON6+9q+iLAHlvqqo2Gw31edjWB0LoS8TOqQcsbj8PBA=="
+      "sig": "3+xKMTf/rhygJ0EzjIDUIWH76e/Or7iAJb2+Q5jO5Pqe9X36WfHdNa/yS6C1Hh9fXlteVynCkjW6riQ6hfaOAw=="
     }
   ]
 }

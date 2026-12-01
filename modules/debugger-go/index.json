@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "debugger-go",
-    "sequence": 2,
-    "expires": "2027-03-26T11:49:20Z",
+    "sequence": 3,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "1.1.0",
     "versions": [
       {
@@ -82,7 +82,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "bhXEsJzoJoEAfdekNdVkv0Z1RvRWx7kGt9CoEeNqE7ovhy4fvZcP4RiRiMLdFEHsb2t/23YOpulDbfYeR9n0Cg=="
+      "sig": "4Z410LseGu36eACa+6xT/WnFRB8Y48EFP6RO7XF2ZhHJDs8Qt0ypEsa6N9kIJlTXd4o4+p7GA9wX7+YdD+8WDw=="
     }
   ]
 }

@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "git-provider-github",
-    "sequence": 1,
-    "expires": "2027-03-24T11:31:05Z",
+    "sequence": 2,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "0.1.0",
     "versions": [
       {
@@ -47,7 +47,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "yZ0q5r5S0IuLFe3oRuPBCMq/PEiYqkNn0PiJxy6OzP2NkQI4y17cL9DiiOtF3JaHEB2SHyK+0wp+O4fYRedjBg=="
+      "sig": "XBJfIH8jWJ2iYkMDCmK9OTSqTUxKKyLCXWqE6qTfxDq08ez8wzMiexfeKZqHBkTiIMo4kgaNoVWzrg6b3N5JAQ=="
     }
   ]
 }

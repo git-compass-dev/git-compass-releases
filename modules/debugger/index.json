@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "debugger",
-    "sequence": 2,
-    "expires": "2027-03-26T12:26:50Z",
+    "sequence": 3,
+    "expires": "2027-03-31T21:05:26Z",
     "versions": [
       {
         "version": "1.0.0",
@@ -48,7 +48,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "SxGnpc027EvdU8vDwHkSqZSqDuSbYCy+KJFNhnYJYDNLid72mhQmV5aNuJEZDjxl/hKJyAIxnOjUFtXO0vJbDA=="
+      "sig": "XNLDiiWuAr33auVCfXz65xXNSQMNQM0lDdflLd9rEJnAMnKncFEbC5owY1O8/QpzGbc8OsTsvQuzJuWqGHe0DQ=="
     }
   ]
 }

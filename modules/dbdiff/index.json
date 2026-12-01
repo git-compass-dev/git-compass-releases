@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "dbdiff",
-    "sequence": 1,
-    "expires": "2027-03-24T11:48:23Z",
+    "sequence": 2,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "1.0.0",
     "versions": [
       {
@@ -47,7 +47,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "t+Mld7CxC72dq6Q1kLKmgxNPXPhKPYBl7mSmYa2ljR5hhTE5GnbqIOiy6u+Bdi6TzU9S46+bcokaS/AAHGAlAg=="
+      "sig": "hmC5xCLTtyZDRAF9oAIs/j7lONK6yg/8iyZiq7v6hkftZMR+NBOW5RQsYQTHQUw+yWfP/+HyZKbLmiTmxaLWCQ=="
     }
   ]
 }

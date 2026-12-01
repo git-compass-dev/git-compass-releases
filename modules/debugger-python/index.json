@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "debugger-python",
-    "sequence": 2,
-    "expires": "2027-03-26T11:52:19Z",
+    "sequence": 3,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "1.1.0",
     "versions": [
       {
@@ -82,7 +82,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "mStPQ+STXMMk09ei6XlqmlqGhVOxqlINf/Eobno7tzaoEIj/c27mYE6lC/IjlCt0u00i9y/x+HHD4A3c+nfCAQ=="
+      "sig": "3FW3iWtfKFkPeDh0m0Vn6bhrCkhoRGYWYGyBKemTVe0diGB9DRAeJCGRdzI8MdNqTFqHsphJv4j4pF1sz2uNBw=="
     }
   ]
 }

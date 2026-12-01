@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "debugger-js",
-    "sequence": 2,
-    "expires": "2027-03-26T11:54:18Z",
+    "sequence": 3,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "1.1.0",
     "versions": [
       {
@@ -82,7 +82,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "UHnnar7tsjuS0AjO7MXCaDkiiaOH5Tyq6JPGgaircEdvF6nMVzF2bS97wDrHGk+kNmOazsvsCnto0CP31pdZCQ=="
+      "sig": "rpLJiWyoU+Dt9oj5+ZpTpHOhVOs2s4qSMiGXPZSVZKWdA8tB/WRqjBo5RJm67DLR9cMgzs2zzrsvf36NMx3jAw=="
     }
   ]
 }

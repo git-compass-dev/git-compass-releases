@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "db-redis",
-    "sequence": 1,
-    "expires": "2027-03-24T11:46:45Z",
+    "sequence": 2,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "1.0.0",
     "versions": [
       {
@@ -47,7 +47,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "SkU18Sa4QrtNYfNPF+LwZR9TKMFjxRDBsMk5dOGCzG5GAhyzUg7bpR6DDb751MEnnnAUvbaoEUMRRlAAoWUeAA=="
+      "sig": "C64W9+WoPwiFy4T7x7/+Cw+9hV+q+JhCiKS/lyDEkYUessmxBaSAUkT3SusshGG/mkfFF3b73lYEUX6I1JToBw=="
     }
   ]
 }

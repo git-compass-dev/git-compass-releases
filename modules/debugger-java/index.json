@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "debugger-java",
-    "sequence": 2,
-    "expires": "2027-03-26T11:57:16Z",
+    "sequence": 3,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "1.1.0",
     "versions": [
       {
@@ -82,7 +82,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "kDgwF8N/8P1ZqZbd5kuy8XsRwQToFLHlLPKzofm7AFWKimSe4WaaqG9Yz35+f+O8w41o+sakqSFD3/jtyPx0CA=="
+      "sig": "MB85JwMB79ZTZn7cwdYJe0i8d/zLvTK0eJNsUY4nJ/OP13jbWyjnz9adxPbNVl/MCSmMXCovphKjo0otUDraCQ=="
     }
   ]
 }

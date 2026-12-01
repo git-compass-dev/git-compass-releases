@@ -3,8 +3,8 @@
     "kind": "module-index",
     "schema": 1,
     "id": "ide",
-    "sequence": 3,
-    "expires": "2027-03-26T11:46:27Z",
+    "sequence": 4,
+    "expires": "2027-03-31T21:05:26Z",
     "latest": "2.0.0",
     "versions": [
       {
@@ -108,7 +108,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "Oj1uikK/xKy2uttxdgWBV2JZ8eHFrOgM+zJ3smaE2aw4O0xM9ZNmcSYPHMkTciM0BT4itZp/OUsWaO+X9wCbBQ=="
+      "sig": "1bll4XtNOfbFCMIcU5nnq4Q/4moUmj8kdXONkD+1qYNUzwOGzsbSdP/6v70a1zj35awSgEf/Y+tQQ4pso92vAQ=="
     }
   ]
 }

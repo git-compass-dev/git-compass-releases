@@ -2,8 +2,8 @@
   "signed": {
     "kind": "module-catalog",
     "schema": 1,
-    "sequence": 45,
-    "expires": "2027-03-27T12:20:01Z",
+    "sequence": 46,
+    "expires": "2027-03-31T21:05:26Z",
     "modules": [
       {
         "id": "ai",
@@ -329,7 +329,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "9exz8aEuGzxj6Z8eVpbfaVXy1oZYQlfyVamNzur8HzPPiao+EiKTEXHlEjwgleSkl5ZMA0LtRtH3uOE4TT97Bw=="
+      "sig": "6m8fkNAW6i5afSKkztupBvsZ37DITYCXNZD7/e74zskk6xB3HA2xQ4o4wwRaaTqB6IvVDCSlUjhwEPJ7P9fBAg=="
     }
   ]
 }
