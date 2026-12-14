@@ -2,8 +2,8 @@
   "signed": {
     "kind": "module-catalog",
     "schema": 1,
-    "sequence": 47,
-    "expires": "2027-04-02T22:34:11Z",
+    "sequence": 48,
+    "expires": "2027-04-13T23:03:31Z",
     "modules": [
       {
         "id": "ai",
@@ -30,7 +30,7 @@
           "en": "Calm (default), Dark and GitHub.",
           "tr": "Sakin (varsayılan), Koyu ve GitHub."
         },
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       },
       {
         "id": "db",
@@ -329,7 +329,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "alSwOgJqhvOibZns68sOH+vMpB0vem3MXCB0dXm9x9Fgw03vX/2swwWemSYYEZ8TSGdUeXQuo8/4dNKwyQ3mDA=="
+      "sig": "Iv6mGFmoPkYPgpTUCYzWaXIz9nxFxYe85h7DmMaV8yIIrVOJJmTrJiyFd5pSBTHwY6HLEowE1gyFXIZ3yqQ3BQ=="
     }
   ]
 }

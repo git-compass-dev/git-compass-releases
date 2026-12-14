@@ -3,10 +3,27 @@
     "kind": "module-index",
     "schema": 1,
     "id": "dark",
-    "sequence": 2,
-    "expires": "2027-03-31T21:05:26Z",
-    "latest": "1.0.0",
+    "sequence": 3,
+    "expires": "2027-04-13T23:03:31Z",
+    "latest": "1.0.1",
     "versions": [
+      {
+        "version": "1.0.1",
+        "type": "theme",
+        "app": "\u003e=0.1.0",
+        "released": "2026-12-14T23:03:31Z",
+        "notes": {
+          "en": "Installs on Git Compass 0.1.x (fixed app version range).",
+          "tr": "Git Compass 0.1.x sürümlerine kurulabiliyor (uygulama sürüm aralığı düzeltildi)."
+        },
+        "files": {
+          "any": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/dark-v1.0.1/dark-1.0.1-any.zip",
+            "sha256": "19def206641f7ba9a70c3ac75f244ef550c6c3265c999c4c1f86f06b433b334c",
+            "size": 4180
+          }
+        }
+      },
       {
         "version": "1.0.0",
         "type": "theme",
@@ -29,7 +46,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "wZCR+SctH5AAZ1s13Ery7ATb0vSUn3kKKMS6MGo5GF1YRRr5mWlifBwBcyNccspZlR9g2bQaQweFC6usSOPqAw=="
+      "sig": "W7QJ/BZ86ezRYL+thdpAgO8SAXXPHGJGMZqVdV6mlAiRT0+ZkDN9pGni5IrHE36XdF7SvSbqlNftB3aRGcAbAw=="
     }
   ]
 }
