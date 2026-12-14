@@ -2,8 +2,8 @@
   "signed": {
     "kind": "module-catalog",
     "schema": 1,
-    "sequence": 48,
-    "expires": "2027-04-13T23:03:31Z",
+    "sequence": 49,
+    "expires": "2027-04-13T23:04:16Z",
     "modules": [
       {
         "id": "ai",
@@ -322,14 +322,14 @@
           "en": "The Light theme.",
           "tr": "Açık tema."
         },
-        "latest": "1.0.0"
+        "latest": "1.0.1"
       }
     ]
   },
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "Iv6mGFmoPkYPgpTUCYzWaXIz9nxFxYe85h7DmMaV8yIIrVOJJmTrJiyFd5pSBTHwY6HLEowE1gyFXIZ3yqQ3BQ=="
+      "sig": "aXklW55mlyMMmK6vSfC4xrW8Jw1HUp5DiCyOQN/7+f7ApocgkLiS+RsOVm1lpEZ0gdrWZ+4RRO3VSZWBKP+QBw=="
     }
   ]
 }
