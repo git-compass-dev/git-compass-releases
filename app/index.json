@@ -3,10 +3,41 @@
     "kind": "app-index",
     "schema": 1,
     "id": "git-compass",
-    "sequence": 3,
-    "expires": "2027-04-01T06:44:32Z",
-    "latest": "0.1.1",
+    "sequence": 4,
+    "expires": "2027-04-13T23:33:36Z",
+    "latest": "0.1.2",
     "versions": [
+      {
+        "version": "0.1.2",
+        "type": "app",
+        "released": "2026-12-14T23:33:36Z",
+        "notes": {
+          "en": "Linux: dark-themed dropdown menus and the app icon now shows in the Ubuntu dock.",
+          "tr": "Linux: açılır menüler artık koyu temaya uyuyor ve uygulama simgesi Ubuntu dock'ta görünüyor."
+        },
+        "files": {
+          "darwin/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.2/git-compass-0.1.2-macos-universal.zip",
+            "sha256": "be9d4941a58078dbda58087c0e2ee89a5bcfa9d8e0056508a4bfda10c1da0c98",
+            "size": 15126697
+          },
+          "darwin/arm64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.2/git-compass-0.1.2-macos-universal.zip",
+            "sha256": "be9d4941a58078dbda58087c0e2ee89a5bcfa9d8e0056508a4bfda10c1da0c98",
+            "size": 15126697
+          },
+          "linux/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.2/git-compass-0.1.2-linux-x86_64.AppImage",
+            "sha256": "8cc67563abe76fa8c83636d92165a1b755dc51aa2281b26e3b91bd8976fcf68a",
+            "size": 83859960
+          },
+          "windows/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.2/git-compass-0.1.2-windows-amd64-installer.exe",
+            "sha256": "ec0d305c69adce4525caeedd3212a52d81b4db6f8acf676d95e9b3d66a03f87e",
+            "size": 9903944
+          }
+        }
+      },
       {
         "version": "0.1.1",
         "type": "app",
@@ -74,7 +105,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "6B5RjaF/m72ayRWvQcLRXVkzpzGWN5w9Gh9RXYDTYjgKSbIAYoksLvJkUJxiaheFEEuaeRE0nWzpNk94bm6MAg=="
+      "sig": "BMamGPMgIPK3mapqs1UoHLNligUXqvfTB2wFW4/sTkbyakwEvOA1wCRkYyGiM0gptY5lii0iFfwrnrMX/EPJDw=="
     }
   ]
 }
