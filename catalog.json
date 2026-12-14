@@ -2,8 +2,8 @@
   "signed": {
     "kind": "module-catalog",
     "schema": 1,
-    "sequence": 49,
-    "expires": "2027-04-13T23:04:16Z",
+    "sequence": 50,
+    "expires": "2027-04-13T23:07:03Z",
     "modules": [
       {
         "id": "ai",
@@ -309,7 +309,7 @@
           "en": "Read-only cluster viewer: kubie contexts, namespaces, pods and logs. Never visible to AI features.",
           "tr": "Salt okunur küme görüntüleyici: kubie context'leri, namespace'ler, pod'lar ve loglar. AI özellikleri hiç göremez."
         },
-        "latest": "0.1.0"
+        "latest": "0.2.0"
       },
       {
         "id": "light",
@@ -329,7 +329,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "aXklW55mlyMMmK6vSfC4xrW8Jw1HUp5DiCyOQN/7+f7ApocgkLiS+RsOVm1lpEZ0gdrWZ+4RRO3VSZWBKP+QBw=="
+      "sig": "6Xo06fZG6lVEJBUKmkVHa6orn0qngwCo4nll50hwUF1wIBxZ36494si67UmsWQ8JtaxBR6zNHNpo9SNJtjjSAA=="
     }
   ]
 }

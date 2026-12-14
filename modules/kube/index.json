@@ -3,10 +3,42 @@
     "kind": "module-index",
     "schema": 1,
     "id": "kube",
-    "sequence": 2,
-    "expires": "2027-03-31T21:05:26Z",
-    "latest": "0.1.0",
+    "sequence": 3,
+    "expires": "2027-04-13T23:07:03Z",
+    "latest": "0.2.0",
     "versions": [
+      {
+        "version": "0.2.0",
+        "type": "module",
+        "sdk": "^1.0",
+        "released": "2026-12-14T23:07:03Z",
+        "notes": {
+          "en": "Pod log search: filter lines or highlight matches.",
+          "tr": "Pod log araması: satırları filtrele ya da eşleşmeleri vurgula."
+        },
+        "files": {
+          "darwin/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/kube-v0.2.0/kube-0.2.0-darwin-amd64.zip",
+            "sha256": "5e648c3be2a1186467c7f9125a8ace521a49e0f67c300ed9bfadf11e918eea85",
+            "size": 5361713
+          },
+          "darwin/arm64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/kube-v0.2.0/kube-0.2.0-darwin-arm64.zip",
+            "sha256": "5ed5baa16a62a772d91828d2802de8b52aa97dfef40696126da09510d82de1c5",
+            "size": 4988016
+          },
+          "linux/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/kube-v0.2.0/kube-0.2.0-linux-amd64.zip",
+            "sha256": "0c79980768989630bc4d567eaa340b3f59f56a11ab2c2b0412ce5f1b4ac0af01",
+            "size": 5250782
+          },
+          "windows/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/kube-v0.2.0/kube-0.2.0-windows-amd64.zip",
+            "sha256": "757561654fe9df2363666559eabc278a6fc944467f803d32e95220342b8f321c",
+            "size": 5417249
+          }
+        }
+      },
       {
         "version": "0.1.0",
         "type": "module",
@@ -44,7 +76,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "h7EJ5CqOkJaiqZOQ/QntBaTCDARoKZo1G/+Gpq/mmuU+mPtuOWZNQ06w9rxDsqgxhpzteHxB3UHz7aOTl8XgCw=="
+      "sig": "J+n5he18ufxqAmZI0HOhQ+Rl4kduwWtkC7iXy230T4Q+SQBmHdX7394RvsUCXFxOI1BgiZi1MA2TUv325eJxBA=="
     }
   ]
 }
