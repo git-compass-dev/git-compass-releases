@@ -2,8 +2,8 @@
   "signed": {
     "kind": "module-catalog",
     "schema": 1,
-    "sequence": 52,
-    "expires": "2027-04-14T06:48:20Z",
+    "sequence": 53,
+    "expires": "2027-04-14T07:05:23Z",
     "modules": [
       {
         "id": "ai",
@@ -197,7 +197,7 @@
           "en": "Local Docker engine: containers grouped by compose project, images, volumes, logs and Docker Desktop start/stop.",
           "tr": "Yerel Docker motoru: compose projesine göre gruplu container'lar, imajlar, volume'lar, loglar ve Docker Desktop başlat/durdur."
         },
-        "latest": "0.3.0"
+        "latest": "0.3.1"
       },
       {
         "id": "git-base",
@@ -329,7 +329,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "ZyXH+k5KeciVh8CnhqHKxtqMch0NY1Oe3xxoeGx/jnX6XkE6UlSLo+MpkNyoOGQrDXPzey+WyswQN8HXsKSUCw=="
+      "sig": "PouB146osR7moi9VNqahFZa1DuCTkid1PhhzcnTtPicnG0gKaHTJU/WWvJEdLTzNKmINQLXbRJUMvlcWxnmnDQ=="
     }
   ]
 }
