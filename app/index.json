@@ -3,10 +3,51 @@
     "kind": "app-index",
     "schema": 1,
     "id": "git-compass",
-    "sequence": 5,
-    "expires": "2027-04-14T06:55:25Z",
-    "latest": "0.1.3",
+    "sequence": 6,
+    "expires": "2027-04-14T17:49:41Z",
+    "latest": "0.1.4",
     "versions": [
+      {
+        "version": "0.1.4",
+        "type": "app",
+        "released": "2026-12-15T17:49:41Z",
+        "notes": {
+          "en": "Updates install in place with a progress screen (deb/rpm via the system password prompt, silent Windows installer).",
+          "tr": "Güncellemeler artık ilerleme ekranıyla yerinde kuruluyor (deb/rpm için sistem parolası, Windows sessiz kurulum)."
+        },
+        "files": {
+          "darwin/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.4/git-compass-0.1.4-macos-universal.zip",
+            "sha256": "7bce5a347229b0d6dbd9a653c3f3a598e7f5030f19cc5042f0686283d7e4819d",
+            "size": 15139265
+          },
+          "darwin/arm64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.4/git-compass-0.1.4-macos-universal.zip",
+            "sha256": "7bce5a347229b0d6dbd9a653c3f3a598e7f5030f19cc5042f0686283d7e4819d",
+            "size": 15139265
+          },
+          "linux/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.4/git-compass-0.1.4-linux-x86_64.AppImage",
+            "sha256": "108459d6b9c7adb1a0c39c72377a37b207b4354d3cb0bb8b07d1c346bc2e2f95",
+            "size": 83855864
+          },
+          "linux/amd64/deb": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.4/git-compass-0.1.4-linux-amd64.deb",
+            "sha256": "e10c42e3a19ea1c24fdf4c8d4af9753d115203ba3f203b487ea79717f031de9b",
+            "size": 7969760
+          },
+          "linux/amd64/rpm": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.4/git-compass-0.1.4-linux-x86_64.rpm",
+            "sha256": "2b17b4cb57a4e1652930eefa3229c25827de16c20075a85db0d98b9d7fe9c9db",
+            "size": 8277810
+          },
+          "windows/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.4/git-compass-0.1.4-windows-amd64-installer.exe",
+            "sha256": "ea06386558fa7255c7e6c0e738409229ecf31235ba2c9d782f9ead2e9bc24f33",
+            "size": 9912653
+          }
+        }
+      },
       {
         "version": "0.1.3",
         "type": "app",
@@ -136,7 +177,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "amAS8wekqTckUKrmCXBvPLjCrJsNCXOHAtVpgG/SLciNCnHjaSpbPuQe0GRPuqVN+4En5mZPsFHktK0nPV6vDQ=="
+      "sig": "rogevX2/9LZV778zG1lAPcavlqmtVLwv2nMbSjwfcEWKFK03hvnQeSxBoNH7KBZZujRZOX1swOytklpyALPBCw=="
     }
   ]
 }
