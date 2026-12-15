@@ -3,7 +3,9 @@
 # signs app/index.json (the in-app updater's feed) with GC_SIGNING_KEY.
 #
 # Update payloads in the index: macOS = zipped universal git-compass.app,
-# Windows = the NSIS installer (per-user install), Linux = the AppImage.
+# Windows = the NSIS installer (per-user install), Linux = the AppImage;
+# deb/rpm installs update from "linux/amd64/deb" and "linux/amd64/rpm"
+# (installed in-app with pkexec; core 0.1.4+).
 #
 # OS code signing is optional and runs only when its secrets are set:
 #   macOS:   APPLE_CERT_P12 (base64 Developer ID Application .p12),
@@ -228,7 +230,9 @@ jobs:
             "darwin/arm64=dist/git-compass-$VERSION-macos-universal.zip" \
             "darwin/amd64=dist/git-compass-$VERSION-macos-universal.zip" \
             "windows/amd64=dist/git-compass-$VERSION-windows-amd64-installer.exe" \
-            "linux/amd64=dist/git-compass-$VERSION-linux-x86_64.AppImage"
+            "linux/amd64=dist/git-compass-$VERSION-linux-x86_64.AppImage" \
+            "linux/amd64/deb=dist/git-compass-$VERSION-linux-amd64.deb" \
+            "linux/amd64/rpm=dist/git-compass-$VERSION-linux-x86_64.rpm"
       - name: Release
         env:
           GH_TOKEN: ${{ github.token }}
