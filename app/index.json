@@ -3,10 +3,41 @@
     "kind": "app-index",
     "schema": 1,
     "id": "git-compass",
-    "sequence": 4,
-    "expires": "2027-04-13T23:33:36Z",
-    "latest": "0.1.2",
+    "sequence": 5,
+    "expires": "2027-04-14T06:55:25Z",
+    "latest": "0.1.3",
     "versions": [
+      {
+        "version": "0.1.3",
+        "type": "app",
+        "released": "2026-12-15T06:55:25Z",
+        "notes": {
+          "en": "Faster home screen: only repos that changed are re-read.",
+          "tr": "Daha hızlı ana ekran: yalnızca değişen repolar yeniden okunuyor."
+        },
+        "files": {
+          "darwin/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.3/git-compass-0.1.3-macos-universal.zip",
+            "sha256": "4596a80e2c326a5a4ba7b81f5ab67434a6f164e4feee9152ebfa534b25c8eede",
+            "size": 15127595
+          },
+          "darwin/arm64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.3/git-compass-0.1.3-macos-universal.zip",
+            "sha256": "4596a80e2c326a5a4ba7b81f5ab67434a6f164e4feee9152ebfa534b25c8eede",
+            "size": 15127595
+          },
+          "linux/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.3/git-compass-0.1.3-linux-x86_64.AppImage",
+            "sha256": "d24a86216073dc0a66bd1b553b9b108a808ee0cc5e01ba6de0dc38142810c2a6",
+            "size": 83859960
+          },
+          "windows/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/app-v0.1.3/git-compass-0.1.3-windows-amd64-installer.exe",
+            "sha256": "f1ee1f07cf4be5b9c15836a5b9d2384004897031768d0906a37ae01ebccef5a4",
+            "size": 9904398
+          }
+        }
+      },
       {
         "version": "0.1.2",
         "type": "app",
@@ -105,7 +136,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "BMamGPMgIPK3mapqs1UoHLNligUXqvfTB2wFW4/sTkbyakwEvOA1wCRkYyGiM0gptY5lii0iFfwrnrMX/EPJDw=="
+      "sig": "amAS8wekqTckUKrmCXBvPLjCrJsNCXOHAtVpgG/SLciNCnHjaSpbPuQe0GRPuqVN+4En5mZPsFHktK0nPV6vDQ=="
     }
   ]
 }
