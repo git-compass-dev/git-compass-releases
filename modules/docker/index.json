@@ -3,10 +3,42 @@
     "kind": "module-index",
     "schema": 1,
     "id": "docker",
-    "sequence": 5,
-    "expires": "2027-03-31T21:05:26Z",
-    "latest": "0.2.0",
+    "sequence": 6,
+    "expires": "2027-04-14T06:46:10Z",
+    "latest": "0.3.0",
     "versions": [
+      {
+        "version": "0.3.0",
+        "type": "module",
+        "sdk": "^1.0",
+        "released": "2026-12-15T06:46:10Z",
+        "notes": {
+          "en": "Usability pass: log search, filters, task output, details panel, workspace link.",
+          "tr": "Kullanılabilirlik: log araması, filtreler, işlem çıktısı, detay paneli, çalışma alanı bağlantısı."
+        },
+        "files": {
+          "darwin/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/docker-v0.3.0/docker-0.3.0-darwin-amd64.zip",
+            "sha256": "8b2e793428766a8ebecc373e39a94395f6ab32e7046954b6f1311e84f25e9efe",
+            "size": 5226407
+          },
+          "darwin/arm64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/docker-v0.3.0/docker-0.3.0-darwin-arm64.zip",
+            "sha256": "edce8ed17048e5f1c55ebef1bd12ea0d5f12bdf87316fffb4f6d050d2b4e3328",
+            "size": 4873130
+          },
+          "linux/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/docker-v0.3.0/docker-0.3.0-linux-amd64.zip",
+            "sha256": "f1713381b3c49332813268b4b585d986cd039f9a380a58709048c7c860799476",
+            "size": 5121617
+          },
+          "windows/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/docker-v0.3.0/docker-0.3.0-windows-amd64.zip",
+            "sha256": "17a40ab29e9bbaa0f77d1eb23f8ef5de9fc5d5a507caa8461541d0e057c56887",
+            "size": 5288743
+          }
+        }
+      },
       {
         "version": "0.2.0",
         "type": "module",
@@ -76,7 +108,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "7eAuXQbdM+ogHxyJQl9+uT7exmUfeTnpdqFFfDRHxhzCzsTjPmOif6TGLiQ7DyV7DaDniFX+FynhOmzqSSm4AA=="
+      "sig": "5FPDQTmA1OHBa+enNe3DSii599I9otdBe9VzIGB9hikhRaWFxyLWu5UoF5vg1+tJYc+xYGb1Z2rrXAUi3kuxCQ=="
     }
   ]
 }
