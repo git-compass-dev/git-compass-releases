@@ -2,8 +2,8 @@
   "signed": {
     "kind": "module-catalog",
     "schema": 1,
-    "sequence": 53,
-    "expires": "2027-04-14T07:05:23Z",
+    "sequence": 54,
+    "expires": "2027-04-14T07:30:17Z",
     "modules": [
       {
         "id": "ai",
@@ -295,7 +295,7 @@
           "en": "Jira Cloud and Data Center: saved JQL queries as stacked panels on your own dashboards, a JQL editor with autocomplete and a space picker, issue details and links to branches and pull requests.",
           "tr": "Jira Cloud ve Data Center: kayıtlı JQL sorguları kendi dashboard'larında alt alta paneller olarak, otomatik tamamlamalı JQL editörü ve space seçici, issue detayı, branch ve PR bağlantıları."
         },
-        "latest": "0.5.0"
+        "latest": "0.5.1"
       },
       {
         "id": "kube",
@@ -329,7 +329,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "PouB146osR7moi9VNqahFZa1DuCTkid1PhhzcnTtPicnG0gKaHTJU/WWvJEdLTzNKmINQLXbRJUMvlcWxnmnDQ=="
+      "sig": "W3uxjn4f9uj3FV6ywZt5CQ5hNbsU7h72nC6DssppAlrYutWi2sJJQkyom4aW0KQ6otzBQxNz4lJATbcG/tFtAQ=="
     }
   ]
 }
