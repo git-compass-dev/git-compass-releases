@@ -3,10 +3,42 @@
     "kind": "module-index",
     "schema": 1,
     "id": "git-base",
-    "sequence": 5,
-    "expires": "2027-04-02T22:34:11Z",
-    "latest": "0.2.1",
+    "sequence": 6,
+    "expires": "2027-04-14T06:48:20Z",
+    "latest": "0.2.2",
     "versions": [
+      {
+        "version": "0.2.2",
+        "type": "module",
+        "sdk": "^1.0",
+        "released": "2026-12-15T06:48:20Z",
+        "notes": {
+          "en": "Home screen reads only repos that changed.",
+          "tr": "Ana ekran yalnızca değişen repoları okuyor."
+        },
+        "files": {
+          "darwin/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/git-base-v0.2.2/git-base-0.2.2-darwin-amd64.zip",
+            "sha256": "0dfab12fd449452eeef85a4f178c7825b17a80313d6529ed142f953d59923b31",
+            "size": 5466989
+          },
+          "darwin/arm64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/git-base-v0.2.2/git-base-0.2.2-darwin-arm64.zip",
+            "sha256": "bff62ffedd8fd8e884ec360903c9d28b3fa846a6dd9ce5d4f03a56533e1765a4",
+            "size": 5156033
+          },
+          "linux/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/git-base-v0.2.2/git-base-0.2.2-linux-amd64.zip",
+            "sha256": "38f4a4e27b1d3c1d83ae1bb55820d1d440c4226630a45b7bcd23b47967b102da",
+            "size": 5339461
+          },
+          "windows/amd64": {
+            "url": "https://github.com/git-compass-dev/git-compass-releases/releases/download/git-base-v0.2.2/git-base-0.2.2-windows-amd64.zip",
+            "sha256": "953e57986079d2adb908395b86fabe6b890f37a5932f2199e3761a156ef861c6",
+            "size": 5520262
+          }
+        }
+      },
       {
         "version": "0.2.1",
         "type": "module",
@@ -140,7 +172,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "6DR/nkYqqIQTVLaibOR/Jka4bKEJ68uZ1PN7mLqQnB8cLI/cISbZIE9R8hvXoGnm9QsX0GocuRZD8N989bGJCw=="
+      "sig": "uc7RCvxdCt0YwdOm59Pu0W+JupkWK1ix+6zZivAEWOaxMKVrPFDru8u8d6QqjqO2vOlQkJrEvQgHbrzjFvUcBA=="
     }
   ]
 }

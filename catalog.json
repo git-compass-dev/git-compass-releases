@@ -2,8 +2,8 @@
   "signed": {
     "kind": "module-catalog",
     "schema": 1,
-    "sequence": 51,
-    "expires": "2027-04-14T06:46:10Z",
+    "sequence": 52,
+    "expires": "2027-04-14T06:48:20Z",
     "modules": [
       {
         "id": "ai",
@@ -211,7 +211,7 @@
           "en": "Commit, branch, diff, merge, rebase, conflicts, history, pull requests and reviews",
           "tr": "Commit, branch, diff, merge, rebase, çakışmalar, geçmiş, pull request ve review"
         },
-        "latest": "0.2.1"
+        "latest": "0.2.2"
       },
       {
         "id": "git-provider-azure",
@@ -329,7 +329,7 @@
   "signatures": [
     {
       "keyid": "72f91e21d10b0178",
-      "sig": "Ti8/v5Noi+ivey269yB7fMwAr7bOB3ljs/LPMEqXrrQQAiiVNW1GKpR4EsIpKKNu+zgt1h28EZ1nTZQVlP4dBw=="
+      "sig": "ZyXH+k5KeciVh8CnhqHKxtqMch0NY1Oe3xxoeGx/jnX6XkE6UlSLo+MpkNyoOGQrDXPzey+WyswQN8HXsKSUCw=="
     }
   ]
 }
